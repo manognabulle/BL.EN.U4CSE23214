@@ -3,8 +3,6 @@ const express = require("express");
 const app = express();
 
 const PORT = 3000;
-
-// Dummy notifications
 const notifications = [
   {
     ID: "1",
